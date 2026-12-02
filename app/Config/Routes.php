@@ -17,5 +17,3 @@ if(file_exists(APPPATH. 'Config/routes/Api.php')){
 if(file_exists(APPPATH. 'Config/routes/Front.php')){
     require APPPATH.'Config/routes/Front.php';
 }
-
-
